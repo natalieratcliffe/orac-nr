@@ -615,13 +615,12 @@ subroutine orac_postproc(mytask, ntasks, lower_bound, upper_bound, &
                         PROB_CLEAR_TYPE)
                       phase_flag = 2_byte
                    case(OVERLAP_TYPE)
-                      if (use_ml .and. &
-                           ! only set if ML cost is less than SL cost
-                           (input_primary(IMul)%costjm(i,j) <= &
-                           input_primary(IIce)%costjm(i,j))) then
-                         phase_flag = 3_byte
-                      else
-                         phase_flag = 2_byte
+                      phase_flag = 2_byte
+                      if (use_ml) then
+                         if (input_primary(IMul)%costjm(i,j) <= &
+                           input_primary(IIce)%costjm(i,j)) then
+                            phase_flag = 3_byte
+                           end if
                       end if
                    case default
                       phase_flag = 0_byte
