@@ -575,7 +575,7 @@ subroutine Read_Driver(Ctrl, global_atts, source_atts)
    Ctrl%Invpar%XLLim(ITau)            = switch_cls(c, Default=0.001, Aer=0.01)
    Ctrl%Invpar%XLLim(IRe)             = switch_cls(c, Default=0.1,  Aer=0.01, &
                                                                     AshEyj=0.01)
-   Ctrl%Invpar%XLLim(IPc)             = switch_cls(c, Default=10.0)
+   Ctrl%Invpar%XLLim(IPc)             = switch_cls(c, Default=10.0, AshEyj=0.1)
    Ctrl%Invpar%XLLim(IFr)             = switch_cls(c, Default=0.0)
    Ctrl%Invpar%XLLim(ITau2)           = switch_cls(c2,Default=0.001)
    Ctrl%Invpar%XLLim(IRe2)            = switch_cls(c2,Default=0.1)

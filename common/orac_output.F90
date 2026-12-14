@@ -274,7 +274,7 @@ module orac_output_m
       real(sreal)   :: cth_scale              = 0.01
       real(sreal)   :: cth_offset             = 0.0
       integer(sint) :: cth_vmin               = -1000
-      integer(sint) :: cth_vmax               = 3500
+      integer(sint) :: cth_vmax               = 6000
       real(sreal)   :: cth_uncertainty_scale  = 0.01
       real(sreal)   :: cth_uncertainty_offset = 0.0
       integer(sint) :: cth_uncertainty_vmin   = 0
@@ -674,11 +674,11 @@ module orac_output_m
 
       real(sreal)    :: ctp_ap_scale  = 0.1
       real(sreal)    :: ctp_ap_offset = 0.0
-      integer(sint)  :: ctp_ap_vmin   = 500
+      integer(sint)  :: ctp_ap_vmin   = 0
       integer(sint)  :: ctp_ap_vmax   = 12000
       real(sreal)    :: ctp_fg_scale  = 0.1
       real(sreal)    :: ctp_fg_offset = 0.0
-      integer(sint)  :: ctp_fg_vmin   = 500
+      integer(sint)  :: ctp_fg_vmin   = 0
       integer(sint)  :: ctp_fg_vmax   = 12000
 
       real(sreal)    :: stemp_ap_scale  = 0.01
