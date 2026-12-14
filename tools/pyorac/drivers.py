@@ -32,12 +32,12 @@ def build_preproc_driver(args):
         # these loops that finds your file.
         nise_locations = (
             'NISE.005/%Y.%m.%d', 'NISE.004/%Y.%m.%d',
-            'NISE.002/%Y.%m.%d', 'NISE.001/%Y.%m.%d',
+            'NISE.002/%Y.%m.%d', 'NISE.001/%Y.%m.%d', 'NISE_A2.001/%Y.%m.%d',
             '%Y', '%Y.%m.%d', '%Y_%m_d', '%Y-%m-%d', ''
         )
         nise_formats = (
             'NISE_SSMISF18_%Y%m%d.HDFEOS', 'NISE_SSMISF17_%Y%m%d.HDFEOS',
-            'NISE_SSMIF13_%Y%m%d.HDFEOS',
+            'NISE_SSMIF13_%Y%m%d.HDFEOS', 'NISE_AMSR2_%Y%m%d.HDFEOS',
         )
         for nise_location, nise_format in product(nise_locations, nise_formats):
             nise = args.File.time.strftime(os.path.join(
